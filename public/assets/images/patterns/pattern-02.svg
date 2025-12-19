@@ -1,0 +1,30 @@
+<svg width="137" height="183" viewBox="0 0 137 183" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.16">
+<mask id="mask0_5999_8798" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="47" width="137" height="137">
+<path d="M135.594 182.505L1.01075 182.505L1.01074 47.9219L135.594 47.9219L135.594 182.505Z" fill="white" stroke="white"/>
+</mask>
+<g mask="url(#mask0_5999_8798)">
+<path d="M251.367 131.316L84.4252 298.258" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M234.773 114.722L67.8315 281.664" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M218.172 98.1205L51.2299 265.063" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M201.57 81.519L34.6284 248.461" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M184.992 64.9238L18.0332 231.883" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M168.398 48.3223L1.43944 215.281" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M151.797 31.7207L-15.1621 198.68" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M135.195 15.127L-31.7637 182.086" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M118.602 -1.47461L-48.3574 165.484" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M102 -18.0762L-64.959 148.883" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M85.4062 -34.6777L-81.5527 132.281" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M68.7969 -51.2545L-98.1451 115.688" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+<path d="M52.2031 -67.856L-114.739 99.086" stroke="#99E2FE" stroke-width="5" stroke-miterlimit="10"/>
+</g>
+<g clip-path="url(#clip0_5999_8798)">
+<path d="M-43.5607 112.063L65.0625 112.062L65.0625 3.43932L-43.5607 3.43933L-43.5607 112.063Z" stroke="#67A0FF" stroke-width="40" stroke-miterlimit="10"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_5999_8798">
+<rect width="115.498" height="115.498" fill="white" transform="translate(68.5 115.5) rotate(180)"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,15 @@
+<?php
+
+namespace App\Filament\Resources\Achievements\Pages;
+
+use App\Filament\Resources\Achievements\AchievementResource;
+use Filament\Resources\Pages\CreateRecord;
+
+class CreateAchievement extends CreateRecord
+{
+    protected static string $resource = AchievementResource::class;
+
+    protected static bool $canCreateAnother = false;
+
+    protected static ?string $title = 'Create Awards & Certifications';
+}
