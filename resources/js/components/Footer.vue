@@ -1,5 +1,5 @@
 <template>
-  <footer class="relative bg-[#001639] w-full text-white text-xs lg:text-sm px-6 md:px-10 lg:px-14 pt-10 xl:pt-12 pb-6">
+  <footer class="relative bg-[#001639] mx-auto max-w-7xl text-white text-xs lg:text-sm px-6 md:px-10 lg:px-14 pt-10 xl:pt-12 pb-6">
     <div class="flex flex-col md:flex-row gap-9 md:gap-20 xl:gap-24 items-start">
       <div class="space-y-4 md:space-y-5.5 md:w-56">
         <img src="/public/assets/images/logo.png" alt="Logo" class="h-10 xl:h-14 w-fit" />
