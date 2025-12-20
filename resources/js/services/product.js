@@ -185,11 +185,65 @@ export const getSolutionsByCompany = async (companySlug) => {
 };
 
 export const getSolutionDetails = async (slug) => {
-  try {
-    const response = await axios.get(`${getUrl}/product/solutions/${slug}`);
-    return response.data;
-  } catch (error) {
-    throw error.response?.data?.message || error.message;
+  // try {
+  //   const response = await axios.get(`${getUrl}/product/solutions/${slug}`);
+  //   return response.data;
+  // } catch (error) {
+  //   throw error.response?.data?.message || error.message;
+  // }
+  return {
+      // "data": {
+      //     "slug": "fire_alarm_system",
+      //     "name": "Fire Alarm System",
+      //     "description": "<p>Detects fire, smoke &amp; heat, triggering alarms and notifications to ensure safety and enable quick evacuation.</p>",
+      //     "image": "https://antiquewhite-bear-495518.hostingersite.com/storage/product/solutions/1/image/01KCEX8X4D19PXTHNGEG4TNHAZ.jpg",
+      //     "brands": [
+      //         {
+      //             "slug": "nittan",
+      //             "name": "Nittan",
+      //             "short_desc": "Innovative, reliable global fire protection.",
+      //             "logo": "https://antiquewhite-bear-495518.hostingersite.com/storage/product/brands/tmp/logo/01KCEQ1HVQJQX91J6PQPPD105P.webp",
+      //             "image": "https://antiquewhite-bear-495518.hostingersite.com/storage/product/brands/tmp/images/01KCEQ1HVSPSZN5EXX3FBASFPV.jpg"
+      //         }
+      //     ]
+      // },
+      // "featured_projects": [
+      //     {
+      //         "id": "xJ10Rk",
+      //         "name": "Eastvara",
+      //         "summary": "Unified BAS, billing, electrical control, genset, and fire alarm system to enhance operational efficiency and building management.",
+      //         "image": "https://antiquewhite-bear-495518.hostingersite.com/storage/project/6/images/01KCEMF6N8115YHMF7MAX61WJV.jpg"
+      //     }
+      // ]
+        "data": {
+            "slug": "barrier_system",
+            "name": "Barrier System",
+            "description": "<p>Controls vehicle access &amp; Pedestrian at entry and exit points using automatic or manual barriers for security management.</p>",
+            "image": "https://antiquewhite-bear-495518.hostingersite.com/storage/product/solutions/2/image/01KCEX9EQWAS1GWCK6P4YC7QGD.jpg",
+            "brands": [
+                {
+                    "slug": "magnetic-auto-control",
+                    "name": "Magnetic Auto Control",
+                    "short_desc": "Access Systems That Take You Further",
+                    "logo": "https://antiquewhite-bear-495518.hostingersite.com/storage/product/brands/tmp/logo/01KCEPZWDX9K3RQABQAXCKR2P0.png",
+                    "image": "https://antiquewhite-bear-495518.hostingersite.com/storage/product/brands/tmp/images/01KCEPZWDZRB3FB6AGYA2XKPTE.jpg"
+                }
+            ]
+        },
+        "featured_projects": [
+            {
+                "id": "bRPVry",
+                "name": "Tower Ekki Podomoro Golf View",
+                "summary": "Access system with pedestrian gates for resident security with centralized control and automatic activity logging.",
+                "image": "https://antiquewhite-bear-495518.hostingersite.com/storage/project/14/images/01KCEN25RKN5GK8Z0B8YW1TQVV.jpg"
+            },
+            {
+                "id": "BgvWR0",
+                "name": "Puri Matahari ",
+                "summary": "BAS for lighting, pump control, sensors, kWh meters and security systems for safe and energy-efficient building management.",
+                "image": "https://antiquewhite-bear-495518.hostingersite.com/storage/project/15/images/01KCEN4MHETJHM1VSX8AN60J90.jpg"
+            }
+        ]
   }
 };
 

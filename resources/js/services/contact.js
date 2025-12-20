@@ -66,12 +66,22 @@ export const getAddress = async () => {
 };
 
 export const getContactCategories = async () => {
-  try {
-    const response = await axios.get(`${getUrl}/contacts/categories`);
-    return response.data;
-  } catch (error) {
-    throw error.response?.data?.message || error.message;
-  }
+  // try {
+  //   const response = await axios.get(`${getUrl}/contacts/categories`);
+  //   return response.data;
+  // } catch (error) {
+  //   throw error.response?.data?.message || error.message;
+  // }
+  return [
+      {
+          "id": 2,
+          "name": "Maintenance & Support"
+      },
+      {
+          "id": 1,
+          "name": "New Project Discussion"
+      }
+  ]
 };
 
 export const sendContact = async (data) => {
