@@ -47,7 +47,8 @@
               class="w-full aspect-[3/2] max-h-113 object-cover object-center"
             />
           </div>
-          <div class="absolute top-1/2 right-0 -translate-y-1/2 bg-primary w-1/2 px-10 py-13.5 space-y-2">
+          <div class="absolute top-1/2 right-0 -translate-y-1/2 bg-primary w-1/2 px-10 py-13.5 space-y-2 flex flex-col justify-center">
+          <!-- <div class="absolute top-1/2 right-0 -translate-y-1/2 bg-primary w-120 h-80 px-10 py-13.5 space-y-2 flex flex-col justify-center"> -->
             <h1 class="uppercase font-medium text-xs">
               Projects That Define Our Standard
             </h1>

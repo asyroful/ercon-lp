@@ -53,16 +53,16 @@
         </SwiperSlide>
 
         <!-- Left Navigation -->
-        <div class="hidden md:block absolute top-1/2 left-14 lg:left-26 z-10 -translate-y-1/2 group/left">
+        <div class="hidden md:flex absolute inset-y-0 left-0 w-50 z-10 items-center justify-center group/left cursor-pointer">
           <button class="p-2 swiper-button-prev-custom text-white cursor-pointer opacity-0 group-hover/left:opacity-100 transition-opacity duration-300">
-            <ChevronLeft class="size-10" />
+            <ChevronLeft class="size-20" />
           </button>
         </div>
 
         <!-- Right Navigation  -->
-        <div class="hidden md:block absolute top-1/2 right-14 lg:right-26 z-10 -translate-y-1/2 group/right">
+        <div class="hidden md:flex absolute inset-y-0 right-0 w-50 z-10 items-center justify-center group/right cursor-pointer">
           <button class="p-2 swiper-button-next-custom text-white cursor-pointer opacity-0 group-hover/right:opacity-100 transition-opacity duration-300">
-            <ChevronRight class="size-10" />
+            <ChevronRight class="size-20" />
           </button>
         </div>
       </Swiper>

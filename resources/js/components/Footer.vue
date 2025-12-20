@@ -1,31 +1,30 @@
 <template>
-  <footer class="relative bg-[#001639] mx-auto max-w-7xl text-white text-xs lg:text-sm px-6 md:px-10 lg:px-14 pt-10 xl:pt-12 pb-6">
+  <footer class="relative bg-[#001639] w-full lg:mx-auto lg:max-w-7xl text-white text-xs lg:text-sm px-6 md:px-10 lg:px-14 pt-10 xl:pt-12 pb-6">
     <div class="flex flex-col md:flex-row gap-9 md:gap-20 xl:gap-24 items-start">
-      <div class="space-y-4 md:space-y-5.5 md:w-56">
-        <img src="/public/assets/images/logo.png" alt="Logo" class="h-10 xl:h-14 w-fit" />
-        <p
-          v-for="(addr, i) in address"
-          :key="i"
-        >
-          <a
-            :href="`https://maps.google.com/?q=${encodeURIComponent(addr)}`"
-            target="_blank"
-            rel="noopener"
-            class="hover:underline"
-          >
-            {{ addr }}
-          </a>
-        </p>
-        <div>
-          <LinkedIn
-            class="fill-white hover:fill-[#0a66c2] cursor-pointer"
-            @click="openLinkedIn"
-          />
-        </div>
-      </div>
-
       <div class="space-y-10 lg:space-y-20">
-        <div class="grid lg:grid-cols-2 xl:grid-cols-3 gap-8 md:gap-10 xl:gap-24">
+        <div class="grid lg:grid-cols-2 xl:grid-cols-4 gap-8 md:gap-10 xl:gap-24">
+          <div class="space-y-4 md:space-y-5.5 md:w-56">
+            <img src="/public/assets/images/logo.png" alt="Logo" class="h-10 xl:h-14 w-fit" />
+            <p
+              v-for="(addr, i) in address"
+              :key="i"
+            >
+              <a
+                :href="`https://maps.google.com/?q=${encodeURIComponent(addr)}`"
+                target="_blank"
+                rel="noopener"
+                class="hover:underline"
+              >
+                {{ addr }}
+              </a>
+            </p>
+            <div>
+              <LinkedIn
+                class="fill-white hover:fill-[#0a66c2] cursor-pointer"
+                @click="openLinkedIn"
+              />
+            </div>
+          </div>
           <div
             v-for="(items, name) in contacts"
             :key="name"

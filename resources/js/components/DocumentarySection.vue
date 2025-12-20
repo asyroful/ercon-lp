@@ -52,16 +52,21 @@
             class="grid grid-cols-2 md:grid-cols-3 gap-6 md:gap-y-10.5"
           >
             <div
-              v-for="item in documentaries"
+              v-for="(item, docIndex) in documentaries"
               :key="item.id"
               class="md:text-center space-y-2 md:space-y-4"
             >
               <Swiper
-                :modules="[Scrollbar]"
+                :modules="[Scrollbar, Navigation]"
                 :scrollbar="{
                   hide: false,
                 }"
-                class="aspect-[3/2]"
+                :loop="true"
+                :navigation="{
+                  nextEl: `.swiper-button-next-doc-${docIndex}`,
+                  prevEl: `.swiper-button-prev-doc-${docIndex}`
+                }"
+                class="aspect-[3/2] relative group"
               >
                 <SwiperSlide
                   v-for="(img, index) in item.images"
@@ -73,6 +78,18 @@
                     alt="Documentary Image"
                   />
                 </SwiperSlide>
+                <!-- Left Navigation -->
+                <div :class="`swiper-button-prev-doc-${docIndex} hidden lg:flex absolute inset-y-0 left-0 items-center justify-center w-12 opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer z-10`">
+                  <button class="text-white cursor-pointer">
+                    <ChevronLeft class="size-6" />
+                  </button>
+                </div>
+                <!-- Right Navigation -->
+                <div :class="`swiper-button-next-doc-${docIndex} hidden lg:flex absolute inset-y-0 right-0 items-center justify-center w-12 opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer z-10`">
+                  <button class="text-white cursor-pointer">
+                    <ChevronRight class="size-6" />
+                  </button>
+                </div>
               </Swiper>
               <p class="text-[11px] md:text-sm font-medium">
                 {{ item.description }}
@@ -102,13 +119,15 @@
 import { ref, onMounted } from "vue";
 import { getDocumentaries } from "@/services/aboutUs";
 import { Swiper, SwiperSlide } from "swiper/vue";
-import { Scrollbar } from "swiper/modules";
+import { Scrollbar, Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/scrollbar";
+import "swiper/css/navigation";
 import SectionTitle from "@/components/ui/SectionTitle.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import Skeleton from "@/components/ui/Skeleton.vue";
 import Pagination from "@/components/ui/Pagination.vue";
+import { ChevronLeft, ChevronRight } from "lucide-vue-next";
 
 const loading = ref(false);
 const tabs = {

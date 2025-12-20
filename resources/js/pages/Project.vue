@@ -10,7 +10,7 @@
           {{ hero.description }}
         </p>
       </div>
-      <div ref="mapContainer" class="relative hidden xl:block w-full">
+      <div ref="mapContainer" class="relative hidden xl:block w-full" @mouseleave="activeRegion = null">
         <MapsSection :activeRegion="activeRegion" @openRegion="openRegion" class="mx-auto xl:max-w-7xl" />
         <div v-if="activeRegion && areas"
           class="absolute z-10 max-w-sm bg-[#1D1D1D] text-white p-6 rounded flex flex-col gap-3"
@@ -36,12 +36,12 @@
             class="!flex !items-center !justify-center overflow-hidden"
             :modules="[Navigation]"
             :loop="true"
+            :initialSlide="8"
             :navigation="{
               nextEl: '.swiper-button-next-region',
               prevEl: '.swiper-button-prev-region'
             }"
             :allowTouchMove="false"
-            @swiper="activeRegionMobile = 'sumatra'"
             @slideChange="onSwipe"
           >
             <SwiperSlide v-for="region in regions" :key="region" class="relative space-y-1 md:space-y-2">
@@ -395,7 +395,8 @@ const summary = ref([
 
 const mapContainer = ref(null);
 const activeRegion = ref(null);
-const activeRegionMobile = ref(null);
+const showRegionModal = ref(false);
+const activeRegionMobile = ref('jawa');
 const tooltipX = ref(0);
 const tooltipY = ref(0);
 const ongoingProjects = ref([]);

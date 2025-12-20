@@ -63,7 +63,7 @@
         </div>
 
         <div class="space-y-3.5 lg:space-y-3">
-          <div class="flex flex-col gap-2 lg:gap-3 pb-1">
+          <div class="flex flex-col gap-2 lg:gap-3">
             <label class="font-medium">Topic<span class="text-red-500">*</span></label>
             <div class="flex flex-col xl:flex-row gap-3 xl:gap-6">
               <template v-if="loading">
@@ -72,7 +72,7 @@
                   <div class="h-4 w-32 bg-gray-4 rounded animate-pulse"></div>
                 </div>
               </template>
-              <label v-else v-for="category in categories" :key="category.id" :for="`topic-${category.id}`" class="flex items-center gap-2 cursor-pointer">
+              <label v-else v-for="category in categories" :key="category.id" :for="`topic-${category.id}`" class="flex items-center gap-2 cursor-pointer py-3">
                 <input type="radio" :id="`topic-${category.id}`" :value="category.id" v-model="form.topic_id"
                   class="sr-only" @change="form.topic_name = category.name" />
                 <span

@@ -21,7 +21,7 @@
     <div
       :class="[
         'gap-5.5 md:gap-x-10 md:gap-y-8 text-center',
-        partners.length < 4 ? 'grid grid-cols-2 md:flex md:flex-row items-center justify-center' : 'grid grid-cols-2 md:grid-cols-4'
+        partners.length < 4 ? 'grid grid-cols-2 md:flex md:flex-row items-center justify-center' : 'grid grid-cols-2 md:grid-cols-5'
       ]"
     >
       <div
